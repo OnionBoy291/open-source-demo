@@ -23,7 +23,7 @@ header {
     display: flex; 
     gap: 10px; 
     margin-bottom: 30px; 
-    background: white; 
+    background: rgb(75, 216, 82); 
     padding: 20px; 
     border-radius: 8px; 
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
@@ -41,14 +41,14 @@ input { flex-grow: 1; }
 }
 
 .card { 
-    background: white; 
+    background: rgb(119, 193, 100); 
     padding: 15px; 
     border-radius: 8px; 
     box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
     text-align: center;
 }
 
-.price { font-weight: bold; color: #27ae60; font-size: 1.2rem; margin: 10px 0; }
+.price { font-weight: bold; color: #d7f0e1; font-size: 1.2rem; margin: 10px 0; }
 
 .btn-add { 
     background: #60388d; 
@@ -60,9 +60,10 @@ input { flex-grow: 1; }
 }
 
 .view-btn { 
+    font-weight: bold;
     display: block;
     margin-top: 10px; 
     text-decoration: none; 
-    color: #3498db; 
+    color: #fcfeffee; 
     font-size: 0.9rem;
 }
